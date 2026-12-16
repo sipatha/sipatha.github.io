@@ -10,10 +10,13 @@ Certified Java developer and Kubestronaut with more than 20 years of experience 
 
 ### Experience
 
-I currently lead AI solutions: retrieval-augmented generation (RAG) and secure multilingual chat on AWS. Before that I led cloud platform and software engineering teams, covering Kubernetes operators, GitOps, Azure and Java microservices.
+I lead cross-functional teams, working with engineers and business stakeholders to turn requirements into software that runs reliably in production.
+
+I currently lead AI solutions: retrieval-augmented generation (RAG) and secure multilingual chat on AWS. Before that I led cloud platform and software engineering teams, covering Kubernetes operators, GitOps, Azure, and Java microservices with Spring Boot and Quarkus.
 
 ### Skills
 
+- **Leadership:** Cross-functional teams, stakeholder management, technical direction
 - **Languages:** Java, Golang, Python, TypeScript
 - **Cloud:** Kubernetes, AWS, Azure, Terraform, FluxCD, GitHub Actions
 - **Frameworks:** Spring Boot, Jakarta EE, Quarkus, Django, Angular
@@ -30,7 +33,7 @@ Bachelor of Science (Hons), Computer Science
 
 ### Lastly,
 
-I'm based in Pretoria, South Africa and available online. My full CV, employment history and references on request.
+I'm based in Pretoria, South Africa and available online. My full CV, employment history and references are available on request.
 
 ## Links
 
