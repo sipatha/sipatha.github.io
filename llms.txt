@@ -22,7 +22,7 @@ I currently lead AI solutions: retrieval-augmented generation (RAG) and secure m
 - **Cloud:** Kubernetes, AWS, Azure, Terraform, FluxCD, GitHub Actions
 - **Frameworks:** Spring Boot, Jakarta EE, Quarkus, Django, Angular, SSO (OIDC & SAML)
 - **Mobile:** Flutter, Firebase
-- **Data and AI:** RAG, OpenSearch, Kafka, Postgres, Oracle
+- **Data and AI:** Agentic spec-driven development (Claude, Copilot), RAG, OpenSearch, Kafka, Postgres, Oracle
 
 **Certifications**
 
