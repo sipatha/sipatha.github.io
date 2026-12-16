@@ -1,0 +1,41 @@
+# Sipathamandla Shoko
+
+> Sipathamandla Shoko is a principal software engineer in South Africa with more than 20 years of experience in Java, Golang, Python, Kubernetes, AWS and Azure.
+
+Base URL: https://shoko.co.za/
+
+This is the professional profile of Sipathamandla Shoko (Principal Software Engineer), for recruiters and hiring managers.
+
+Certified Java developer and Kubestronaut with more than 20 years of experience building software for the financial services and automotive industries.
+
+### Experience
+
+I currently lead AI solutions: retrieval-augmented generation (RAG) and secure multilingual chat on AWS. Before that I led cloud platform and software engineering teams, covering Kubernetes operators, GitOps, Azure and Java microservices.
+
+### Skills
+
+- **Languages:** Java, Golang, Python, TypeScript
+- **Cloud:** Kubernetes, AWS, Azure, Terraform, FluxCD, GitHub Actions
+- **Frameworks:** Spring Boot, Jakarta EE, Quarkus, Django, Angular
+- **Data and AI:** RAG, OpenSearch, Kafka, Postgres, Oracle
+
+### Certifications
+
+Certified Kubestronaut (KCNA, KCSA, CKAD, CKA, CKS), Azure Fundamentals, Terraform Associate and Oracle Certified Java Programmer.
+
+### Education
+
+**National University of Science & Technology**, 2002-2006  
+Bachelor of Science (Hons), Computer Science
+
+### Lastly,
+
+I'm based in Pretoria, South Africa and available online. My full CV, employment history and references on request.
+
+## Links
+
+- [Website](https://shoko.co.za/): this profile as a web page
+- [📧 sipatha@vambita.com](mailto:sipatha@vambita.com)
+- [📞 +27 87 802 7498](tel:+27878027498)
+- [💼 LinkedIn](https://www.linkedin.com/in/sipatha/)
+- [💻 GitHub](https://github.com/sipatha)

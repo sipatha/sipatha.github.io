@@ -1,0 +1,86 @@
+/* Archivo, Latin characters only: https://fonts.google.com/specimen/Archivo */
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/archivo-latin.woff2") format("woff2");
+}
+
+/* These are the places where the theme sets Inter or Lora. */
+.body,
+.bio p,
+.bio h1,
+.bio h2,
+.bio h3,
+.bio h4,
+.bio h5,
+.bio h6,
+.list {
+  font-family: Archivo, sans-serif;
+}
+
+/* The theme styles only paragraphs in the text. Match the other elements to them. */
+.bio h2 {
+  margin-top: 60px;
+  margin-bottom: 20px;
+  color: #ddd;
+}
+
+.bio h3 {
+  margin-top: 30px;
+  margin-bottom: 8px;
+  color: #47bec7;
+  font-size: 20px;
+  line-height: 130%;
+}
+
+.bio p,
+.bio li {
+  font-size: 18px;
+  line-height: 150%;
+}
+
+.bio h3 + p {
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.bio ul {
+  margin-bottom: 30px;
+  padding-left: 20px;
+}
+
+.bio li {
+  margin-bottom: 6px;
+}
+
+@media screen and (max-width: 479px) {
+  .bio p,
+  .bio li {
+    font-size: 16px;
+  }
+}
+
+/* The theme gives each link list a third of the width, which is too narrow for an
+   email address. Fit the lists to their content, and wrap them if necessary. */
+.links {
+  flex-wrap: wrap;
+  gap: 20px 48px;
+}
+
+/* Without this, the theme's clearfix takes up a gap. */
+.links::before,
+.links::after {
+  display: none;
+}
+
+.links .column {
+  width: auto;
+  margin-bottom: 0;
+  padding: 0;
+}
+
+.list a {
+  white-space: nowrap;
+}
